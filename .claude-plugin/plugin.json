@@ -1,0 +1,6 @@
+{
+  "name": "yosemite",
+  "version": "0.2.1",
+  "description": "A Yosemite valley backdrop that turns from day to night as the context window fills, with ambient sound and a Text size dropdown.",
+  "types": "./types/index.d.ts"
+}
